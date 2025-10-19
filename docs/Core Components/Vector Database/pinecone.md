@@ -30,10 +30,14 @@ sidebar_position: 1
 
 ![alt_text](/../assets/images/pinecone6.png)
 
-8. Go to Pinecone dashboard and click API keys to get API key and environment. 
+8. Go to Pinecone dashboard and click API keys to get your API key. 
 
 ![alt_text](/../assets/images/pinecone7.png)
 
-9. Add these in Vector Database settings and click Connect. This will connect your Pinecone index.
+9. To find your environment, go to your Indexes page and look at the endpoint URL of your index. The environment is the region shown in the URL (e.g., if your endpoint is `https://my-index-abc123.svc.us-east-1-aws.pinecone.io`, your environment is `us-east-1-aws`).
+
+**Note:** Pinecone's newer interface shows the environment as part of the index endpoint rather than in the API Keys section.
+
+10. Add your API key, environment, and index name in Vector Database settings and click Connect. This will connect your Pinecone index.
 
 ![alt_text](/../assets/images/pinecone8.png)
